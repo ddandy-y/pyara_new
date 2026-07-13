@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+pyara_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Audio datasets
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aiff
+
+# Metadata generated for local dataset
+metadata.tsv
+metadata_split.tsv
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.bin
+*.ckpt
+pyara/Model/
+
+# Training outputs
+runs/
+training_runs/
+wandb/
+logs/
+
+# Local config
+.env
+*.local

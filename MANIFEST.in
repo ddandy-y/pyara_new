@@ -1,0 +1,36 @@
+include LICENSE
+include README.md
+include README_CHANGES.md
+include PyAra_Api.md
+include requirements.txt
+
+recursive-include pyara *.py
+
+include build_metadata.py
+include split_metadata.py
+include train.py
+include train_improved.py
+include evaluate.py
+include test_pyara.py
+include config.py
+
+recursive-include tests *.py
+recursive-include tests/test_audio *.wav
+recursive-include tests/test_audio *.mp3
+recursive-include tests/test_audio *.flac
+recursive-include tests/test_audio *.ogg
+recursive-include tests/test_audio *.aiff
+
+exclude metadata.tsv
+exclude metadata_split.tsv
+exclude *.pt
+exclude *.pth
+exclude *.bin
+exclude *.zip
+
+recursive-exclude * __pycache__
+recursive-exclude * *.py[cod]
+recursive-exclude runs *
+recursive-exclude training_runs *
+recursive-exclude pyara_old *
+recursive-exclude pyara_unpack *

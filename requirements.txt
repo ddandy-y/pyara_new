@@ -1,0 +1,20 @@
+﻿# Core numerical stack
+numpy>=1.26,<3.0
+scipy>=1.11
+
+# Audio processing
+librosa>=0.10.2
+soundfile>=0.12.1
+spafe>=0.3.3
+
+# Machine learning
+scikit-learn>=1.4
+
+# Deep learning
+# Install torch/torchaudio according to your CUDA version:
+# https://pytorch.org/get-started/locally/
+torch>=2.2
+torchaudio>=2.2
+
+# Utilities
+tqdm>=4.66
